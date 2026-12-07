@@ -1,0 +1,501 @@
+{
+  "investors": [
+    {
+      "investor_id": "I001",
+      "name": "Ali Khan",
+      "balance": 749800.0,
+      "holdings": {
+        "HBL": 500,
+        "LUCK": 150,
+        "SYS": 100
+      }
+    },
+    {
+      "investor_id": "I002",
+      "name": "Sara Ahmed",
+      "balance": 658630.0,
+      "holdings": {
+        "SYS": 150,
+        "LUCK": 40
+      }
+    }
+  ],
+  "stocks": [
+    {
+      "symbol": "HBL",
+      "name": "Habib Bank Limited",
+      "sector": "Banking",
+      "price": 160.0
+    },
+    {
+      "symbol": "LUCK",
+      "name": "Lucky Cement Limited",
+      "sector": "Cement",
+      "price": 915.0
+    },
+    {
+      "symbol": "SYS",
+      "name": "Systems Limited",
+      "sector": "IT",
+      "price": 448.0
+    }
+  ],
+  "transactions": [
+    {
+      "type": "BUY",
+      "transaction_id": "T001",
+      "investor_id": "I001",
+      "symbol": "HBL",
+      "quantity": 500,
+      "price": 151.5,
+      "date": "2026-11-03"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T002",
+      "investor_id": "I001",
+      "symbol": "HBL",
+      "quantity": 200,
+      "price": 152.0,
+      "date": "2026-11-04"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T003",
+      "investor_id": "I001",
+      "symbol": "LUCK",
+      "quantity": 100,
+      "price": 910.0,
+      "date": "2026-11-05"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T004",
+      "investor_id": "I001",
+      "symbol": "HBL",
+      "quantity": 300,
+      "price": 153.0,
+      "date": "2026-11-06"
+    },
+    {
+      "type": "SELL",
+      "transaction_id": "T005",
+      "investor_id": "I001",
+      "symbol": "HBL",
+      "quantity": 300,
+      "price": 161.0,
+      "date": "2026-11-09"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T006",
+      "investor_id": "I001",
+      "symbol": "LUCK",
+      "quantity": 50,
+      "price": 885.0,
+      "date": "2026-11-10"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T007",
+      "investor_id": "I001",
+      "symbol": "SYS",
+      "quantity": 100,
+      "price": 428.0,
+      "date": "2026-11-12"
+    },
+    {
+      "type": "SELL",
+      "transaction_id": "T008",
+      "investor_id": "I001",
+      "symbol": "HBL",
+      "quantity": 200,
+      "price": 158.0,
+      "date": "2026-11-13"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T009",
+      "investor_id": "I002",
+      "symbol": "SYS",
+      "quantity": 200,
+      "price": 400.0,
+      "date": "2026-11-02"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T010",
+      "investor_id": "I002",
+      "symbol": "SYS",
+      "quantity": 100,
+      "price": 412.0,
+      "date": "2026-11-06"
+    },
+    {
+      "type": "BUY",
+      "transaction_id": "T011",
+      "investor_id": "I002",
+      "symbol": "LUCK",
+      "quantity": 40,
+      "price": 908.0,
+      "date": "2026-11-11"
+    },
+    {
+      "type": "SELL",
+      "transaction_id": "T012",
+      "investor_id": "I002",
+      "symbol": "SYS",
+      "quantity": 150,
+      "price": 441.0,
+      "date": "2026-11-16"
+    }
+  ],
+  "market_data": [
+    {
+      "symbol": "HBL",
+      "date": "2026-11-02",
+      "open_price": 148.5,
+      "high": 151.5,
+      "low": 147.01,
+      "close": 150.0,
+      "volume": 1000000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-03",
+      "open_price": 150.0,
+      "high": 153.02,
+      "low": 148.5,
+      "close": 151.5,
+      "volume": 1100000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-04",
+      "open_price": 151.5,
+      "high": 153.52,
+      "low": 149.98,
+      "close": 152.0,
+      "volume": 900000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-05",
+      "open_price": 152.0,
+      "high": 153.52,
+      "low": 149.29,
+      "close": 150.8,
+      "volume": 1000000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-06",
+      "open_price": 150.8,
+      "high": 154.53,
+      "low": 149.29,
+      "close": 153.0,
+      "volume": 1200000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-09",
+      "open_price": 153.0,
+      "high": 163.12,
+      "low": 151.47,
+      "close": 161.5,
+      "volume": 3100000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-10",
+      "open_price": 161.5,
+      "high": 163.12,
+      "low": 158.4,
+      "close": 160.0,
+      "volume": 1300000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-11",
+      "open_price": 160.0,
+      "high": 161.6,
+      "low": 156.91,
+      "close": 158.5,
+      "volume": 1000000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-12",
+      "open_price": 158.5,
+      "high": 160.59,
+      "low": 156.91,
+      "close": 159.0,
+      "volume": 900000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-13",
+      "open_price": 159.0,
+      "high": 160.59,
+      "low": 155.43,
+      "close": 157.0,
+      "volume": 1100000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-16",
+      "open_price": 157.0,
+      "high": 159.58,
+      "low": 155.43,
+      "close": 158.0,
+      "volume": 1000000
+    },
+    {
+      "symbol": "HBL",
+      "date": "2026-11-17",
+      "open_price": 158.0,
+      "high": 161.6,
+      "low": 156.42,
+      "close": 160.0,
+      "volume": 1000000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-02",
+      "open_price": 891.0,
+      "high": 909.0,
+      "low": 882.09,
+      "close": 900.0,
+      "volume": 300000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-03",
+      "open_price": 900.0,
+      "high": 914.05,
+      "low": 891.0,
+      "close": 905.0,
+      "volume": 310000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-04",
+      "open_price": 905.0,
+      "high": 914.05,
+      "low": 889.02,
+      "close": 898.0,
+      "volume": 290000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-05",
+      "open_price": 898.0,
+      "high": 919.1,
+      "low": 889.02,
+      "close": 910.0,
+      "volume": 305000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-06",
+      "open_price": 910.0,
+      "high": 924.15,
+      "low": 900.9,
+      "close": 915.0,
+      "volume": 300000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-09",
+      "open_price": 915.0,
+      "high": 924.15,
+      "low": 902.88,
+      "close": 912.0,
+      "volume": 295000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-10",
+      "open_price": 912.0,
+      "high": 939.36,
+      "low": 844.8,
+      "close": 880.0,
+      "volume": 800000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-11",
+      "open_price": 880.0,
+      "high": 919.1,
+      "low": 871.2,
+      "close": 910.0,
+      "volume": 420000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-12",
+      "open_price": 910.0,
+      "high": 919.1,
+      "low": 895.95,
+      "close": 905.0,
+      "volume": 310000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-13",
+      "open_price": 905.0,
+      "high": 917.08,
+      "low": 895.95,
+      "close": 908.0,
+      "volume": 300000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-16",
+      "open_price": 908.0,
+      "high": 921.12,
+      "low": 898.92,
+      "close": 912.0,
+      "volume": 305000
+    },
+    {
+      "symbol": "LUCK",
+      "date": "2026-11-17",
+      "open_price": 912.0,
+      "high": 924.15,
+      "low": 902.88,
+      "close": 915.0,
+      "volume": 298000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-02",
+      "open_price": 396.0,
+      "high": 404.0,
+      "low": 392.04,
+      "close": 400.0,
+      "volume": 500000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-03",
+      "open_price": 400.0,
+      "high": 408.04,
+      "low": 396.0,
+      "close": 404.0,
+      "volume": 510000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-04",
+      "open_price": 404.0,
+      "high": 412.08,
+      "low": 399.96,
+      "close": 408.0,
+      "volume": 495000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-05",
+      "open_price": 408.0,
+      "high": 412.08,
+      "low": 401.94,
+      "close": 406.0,
+      "volume": 505000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-06",
+      "open_price": 406.0,
+      "high": 416.12,
+      "low": 401.94,
+      "close": 412.0,
+      "volume": 520000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-09",
+      "open_price": 412.0,
+      "high": 422.18,
+      "low": 407.88,
+      "close": 418.0,
+      "volume": 530000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-10",
+      "open_price": 418.0,
+      "high": 429.25,
+      "low": 413.82,
+      "close": 425.0,
+      "volume": 515000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-11",
+      "open_price": 425.0,
+      "high": 429.25,
+      "low": 416.79,
+      "close": 421.0,
+      "volume": 500000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-12",
+      "open_price": 421.0,
+      "high": 432.28,
+      "low": 416.79,
+      "close": 428.0,
+      "volume": 540000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-13",
+      "open_price": 428.0,
+      "high": 439.35,
+      "low": 423.72,
+      "close": 435.0,
+      "volume": 525000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-16",
+      "open_price": 435.0,
+      "high": 445.41,
+      "low": 430.65,
+      "close": 441.0,
+      "volume": 510000
+    },
+    {
+      "symbol": "SYS",
+      "date": "2026-11-17",
+      "open_price": 441.0,
+      "high": 452.48,
+      "low": 436.59,
+      "close": 448.0,
+      "volume": 505000
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-11-09",
+      "symbol": "HBL",
+      "description": "Quarterly profit announced above analyst expectations"
+    },
+    {
+      "date": "2026-11-10",
+      "symbol": "LUCK",
+      "description": "Government announces new cement export duty"
+    },
+    {
+      "date": "2026-11-12",
+      "symbol": "SYS",
+      "description": "Company signs a large overseas software contract"
+    },
+    {
+      "date": "2026-11-16",
+      "symbol": "HBL",
+      "description": "Central bank announces its policy rate decision"
+    }
+  ]
+}
